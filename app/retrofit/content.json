@@ -1,0 +1,172 @@
+{
+  "name": "Retrofit",
+  "title": "Give your old vehicle a new \"JEEVA\"",
+  "video": "/media/retrofit/retrofit-hero.mp4",
+  "faces": "/media/home/T87dViYsXvKW91ouayVpMN0rBrA.png",
+  "summary": "Riders like you are already partnering with us. Here are some of their stories.",
+  "watch": "/media/home/sbnFMCHbr5zIhbQ9Ug50GyiRI9k.png",
+  "intro": "We retrofit your existing 2 wheeler or 3 wheeler with safe, certified electric tech powered by swappable batteries — so you save money and the planet.",
+  "features": [
+    "Don't Scrap. Go Electric",
+    "Lowest Running Cost",
+    "Most Affordable Kit",
+    "Lifetime Warranty"
+  ],
+  "icons": [
+    "/media/retrofit/retrofit-framer-d0UW6.svg",
+    "/media/retrofit/retrofit-framer-7UFNB.svg",
+    "/media/individuals/battery.svg",
+    "/media/retrofit/retrofit-framer-Kixr7.svg",
+    "/media/individuals/battery.svg",
+    "/media/individuals/benefits.svg",
+    "/media/individuals/stories.svg"
+  ],
+  "benefitHeading": ["Why Retrofitting", "Works for You?"],
+  "storyHeading": ["Hear from our", "Retrofit Users"],
+  "storyLabel": "Hear from our Riders",
+  "benefits": [
+    {
+      "title": "Ride Unlimited",
+      "body": "Ride as much as you want with our               all-inclusive battery swapping plans —                 freedom with every kilometer.",
+      "art": "/media/retrofit/retrofit-benefit-wide0.png",
+      "mobile": "/media/retrofit/retrofit-benefit-narrow0.png"
+    },
+    {
+      "title": "Big Savings",
+      "body": "Lowest Running Cost in the Game Zero battery cost. Zero charging cost. Lowest kit price. Just ride more and spend less.",
+      "art": "/media/retrofit/retrofit-benefit-wide1.png",
+      "mobile": "/media/retrofit/retrofit-benefit-narrow1.png"
+    },
+    {
+      "title": "Advanced LFP Technology",
+      "body": "Zero fire incidents with AIS156 certified advanced LFP technology",
+      "art": "/media/retrofit/retrofit-benefit-wide2.png",
+      "mobile": "/media/retrofit/retrofit-benefit-narrow2.png"
+    },
+    {
+      "title": "Better Resale",
+      "body": "No battery ownership means no depreciation stress. Enjoy strong resale value without battery maintenance hassles.",
+      "art": "/media/home/sbnFMCHbr5zIhbQ9Ug50GyiRI9k.png",
+      "mobile": "/media/retrofit/retrofit-benefit-narrow3.png"
+    },
+    {
+      "title": "Quick  Returns",
+      "body": "Faster payback, lower running costs.",
+      "art": "/media/retrofit/retrofit-benefit-wide4.png",
+      "mobile": "/media/retrofit/retrofit-benefit-narrow4.png"
+    }
+  ],
+  "stories": [
+    {
+      "quote": "“Fuel used to eat into my daily earnings. With Indofast retrofit, I now ride electric without worrying about petrol prices. It’s helped me save more and spend less every single day.”",
+      "name": "Ramesh",
+      "role": "Vegetable Vendor",
+      "art": "/media/home/B8Cpy7OUBcvMcgnBCHMC87o.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“The conversion cost was very reasonable. My scooter runs smooth, quiet, and clean. No smoke, no petrol smell it feels great to ride something that’s good for me and the environment.”",
+      "name": "Tariq",
+      "role": "Delivery Boy",
+      "art": "/media/home/HYKWSZhx8Uj6dru17rTUYETHw.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“I’ve reduced my travel cost by nearly 70% after switching to electric. My same old scooter now runs cleaner, smoother, and way cheaper. Retrofit was totally worth it.”",
+      "name": "Devendra",
+      "role": "Mobile Repair Technician",
+      "art": "/media/home/8lueCtuMaZCw7KSuNQuIeaJ50U.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“I thought converting a vehicle would be complicated. But Indofast made it so easy from installation to paperwork. I save thousands a month now, and the ride is just as good as new.”",
+      "name": "Mohammed",
+      "role": "E-commerce Delivery Agent",
+      "art": "/media/home/trayjfQMFTy6QzaPGf2LWBt1qE.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“Indofast’s retrofit service was affordable and quick. They even helped with all the RTO paperwork, which I thought would be a headache. My travel cost is now 80% less, and I feel proud riding electric.”",
+      "name": "Sushma",
+      "role": "Tuition Teacher",
+      "art": "/media/home/B8Cpy7OUBcvMcgnBCHMC87o.svg",
+      "portrait": "/media/retrofit/retrofit-portrait-4.jpg"
+    },
+    {
+      "quote": "“I was very unsure about how the paperwork would go. But Indofast managed all of it. Today I save over ₹150 per day on fuel that’s a massive relief for my monthly budget.”",
+      "name": "Meera",
+      "role": "Local Home Chef",
+      "art": "/media/home/HYKWSZhx8Uj6dru17rTUYETHw.svg",
+      "portrait": "/media/retrofit/retrofit-portrait-5.jpg"
+    },
+    {
+      "quote": "“No more waiting at petrol pumps, no sudden fuel expenses. The electric ride is smooth, quiet, and incredibly affordable. I wish I had done the retrofit sooner.”",
+      "name": "Harsh",
+      "role": "College Student",
+      "art": "/media/home/trayjfQMFTy6QzaPGf2LWBt1qE.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“I converted my petrol scooter for less than half the cost of a new EV. I save over ₹5,000 every month now, and honestly, I don’t miss fuel at all. It’s one of my best decisions yet.”",
+      "name": "Anil",
+      "role": "Medical Courier",
+      "art": "/media/home/B8Cpy7OUBcvMcgnBCHMC87o.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“Buying a new EV was out of budget. Retrofitting my old scooter saved me big, and Indofast handled everything smoothly from fitting to paperwork. Now I ride electric with full peace of mind.”",
+      "name": "Jatin",
+      "role": "Auto Spare Parts Agent",
+      "art": "/media/home/HYKWSZhx8Uj6dru17rTUYETHw.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“I didn’t want to give up my old bike, and Indofast gave me a way to keep it but electric. No more fuel worries. I save every single day and ride with pride.”",
+      "name": "Alok",
+      "role": "Hardware Store Owner",
+      "art": "/media/home/8lueCtuMaZCw7KSuNQuIeaJ50U.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“I always wanted to switch to an EV, but couldn’t afford a new one. Indofast made retrofit possible and now I ride green, save more, and feel proud every time I start the scooter.”",
+      "name": "Neena",
+      "role": "School Clerk",
+      "art": "/media/home/trayjfQMFTy6QzaPGf2LWBt1qE.svg",
+      "portrait": "/media/retrofit/retrofit-portrait-10.jpg"
+    }
+  ],
+  "setup": {
+    "label": "Retrofitting",
+    "summary": "Watch How it Works",
+    "icons": [
+      "/media/individuals/battery.svg",
+      "/media/retrofit/retrofit-framer-XmMiC.svg",
+      "/media/individuals/stories.svg",
+      "/media/individuals/individuals.svg",
+      "/media/partners/fleet-framer-Bi70M.svg"
+    ],
+    "steps": [
+      {
+        "title": "Vehicle Assessment",
+        "body": "Our team conducts a thorough compatibility check to assess yourauto or bike’s make, model, electrical system, and structural readiness for retrofitting.",
+        "video": "/media/retrofit/retrofit-step-1.mp4"
+      },
+      {
+        "title": "Retrofit Installation",
+        "body": "Our certified retrofit partner/technicians carry out the retrofit installation with precision and care. The kit is integrated seamlessly into your bike, ensuring safety, reliability, and optimal performance.",
+        "video": "/media/retrofit/retrofit-step-2.mp4"
+      },
+      {
+        "title": "Swap & Ride",
+        "body": "Access our growing network of swap stations, drop in your used battery, pick up a fully charged one, and ride on. No waiting, no charging downtime.",
+        "video": "/media/retrofit/retrofit-step-3.mp4"
+      }
+    ]
+  },
+  "poster": "/media/retrofit/retrofit-hero.jpg",
+  "posters": [
+    "/media/retrofit/retrofit-step-1.jpg",
+    "/media/retrofit/retrofit-step-2.jpg",
+    "/media/retrofit/retrofit-step-3.jpg"
+  ]
+}

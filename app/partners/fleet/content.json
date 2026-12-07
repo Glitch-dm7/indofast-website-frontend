@@ -1,0 +1,206 @@
+{
+  "name": "Fleet",
+  "title": "Fleets that never Stop. Energy that never Runs Out",
+  "hero": "/media/partners/fleet-hero.png",
+  "mobile": "/media/partners/fleet-hero-mobile.png",
+  "intro": "From last-mile to long haul, our battery swapping tech keeps your fleet moving — faster, safer, and smarter.",
+  "features": [
+    "Scalable Operations",
+    "Cost Efficiency",
+    "Centralized Control",
+    "User-Friendly App"
+  ],
+  "icons": [
+    "/media/partners/fleet-framer-cu9UT.svg",
+    "/media/individuals/range.svg",
+    "/media/partners/fleet-framer-pKQr1.svg",
+    "/media/partners/fleet-framer-wbzRV.svg",
+    "/media/partners/fleet-framer-PjeYl.svg",
+    "/media/individuals/benefits.svg",
+    "/media/partners/fleet-framer-kirdR.svg"
+  ],
+  "benefitHeading": ["How are we", "powering the Hustle?"],
+  "storyHeading": ["Voices from Our", "Fleet Network"],
+  "storyLabel": "Hear from our fleet partners",
+  "benefits": [
+    {
+      "title": "Zero Downtime",
+      "body": "Swap batteries in minutes and keep your fleet on the road..",
+      "art": "/media/partners/fleet-benefit-wide0.png",
+      "mobile": "/media/partners/fleet-benefit-narrow1.png"
+    },
+    {
+      "title": "Predictable Costs",
+      "body": "Fixed, transparent subscription plans - no fuel shocks.",
+      "art": "/media/partners/fleet-benefit-wide1.png",
+      "mobile": "/media/partners/fleet-benefit-narrow2.png"
+    },
+    {
+      "title": "Smart  Analytics",
+      "body": "Real-time usage data and fleet performance insights.",
+      "art": "/media/partners/fleet-benefit-wide2.png",
+      "mobile": "/media/partners/fleet-benefit-narrow3.png"
+    },
+    {
+      "title": "Instant Support",
+      "body": "Dedicated fleet support for priority service.",
+      "art": "/media/partners/fleet-benefit-wide3.png",
+      "mobile": "/media/partners/fleet-benefit-wide3.png"
+    },
+    {
+      "title": "Multi-Vehicle Compatibility",
+      "body": "From e-loaders to 2-wheelers - one platform powers all.",
+      "art": "/media/partners/fleet-benefit-wide4.png",
+      "mobile": "/media/partners/fleet-benefit-narrow0.png"
+    }
+  ],
+  "stories": [
+    {
+      "quote": "“We moved from petrol to EVs last year. Indofast helped bring our per-bike cost down from ₹250 to just ₹60. Now we offer rentals at a much lower price, which keeps riders happy and business running smooth.”",
+      "name": "Amit",
+      "role": "Fleet Owner",
+      "art": "/media/home/B8Cpy7OUBcvMcgnBCHMC87o.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“Fuel and maintenance were eating into our profits. Indofast’s battery swap model cut down our cost per bike by over 70%. That kind of saving made our rental operations much more sustainable and scalable.”",
+      "name": "Sonal",
+      "role": "Delivery Fleet Manager",
+      "art": "/media/home/HYKWSZhx8Uj6dru17rTUYETHw.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“Earlier, our vehicle cost was very high. With Indofast, we don’t buy batteries anymore. We simply rent and swap, which helps keep our monthly costs in control and fuels faster growth.”",
+      "name": "Karthik",
+      "role": "EV Rental Partner",
+      "art": "/media/home/8lueCtuMaZCw7KSuNQuIeaJ50U.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“Scaling with petrol bikes was tough. Indofast’s swap model made it easy to expand and let us give bikes to more riders at affordable rates. It’s a win-win for our team and our partners.”",
+      "name": "Ravi",
+      "role": "Fleet Operator",
+      "art": "/media/home/trayjfQMFTy6QzaPGf2LWBt1qE.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“No fuel bills, no waiting to charge. Our riders just swap and go. That speed and simplicity lets us rent bikes at a price that brings in new riders every day.”",
+      "name": "Pooja",
+      "role": "Operations Lead",
+      "art": "/media/home/B8Cpy7OUBcvMcgnBCHMC87o.svg",
+      "portrait": "/media/partners/fleet-portrait-4.jpg"
+    },
+    {
+      "quote": "“Thanks to Indofast, our per-bike daily cost is now less than half of what it used to be. We’ve lowered rental rates, improved earnings, and kept everything running efficiently.”",
+      "name": "Imran",
+      "role": "Bike Rental Coordinator",
+      "art": "/media/home/HYKWSZhx8Uj6dru17rTUYETHw.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“High petrol prices made our rental business hard to sustain. Now we run on EVs with battery swapping and can offer bikes for under ₹200 per day. That made all the difference.”",
+      "name": "Chirag",
+      "role": "Franchise Fleet Partner",
+      "art": "/media/home/8lueCtuMaZCw7KSuNQuIeaJ50U.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“Our biggest issue was charging downtime. Riders lost hours. Swapping changed everything — no waiting, no stalls. It also brought down energy costs, which boosted both our margins and rider satisfaction.”",
+      "name": "Divya",
+      "role": "Fleet Manager",
+      "art": "/media/home/trayjfQMFTy6QzaPGf2LWBt1qE.svg",
+      "portrait": "/media/partners/fleet-portrait-7.jpg"
+    },
+    {
+      "quote": "“We manage 40+ bikes. Earlier, we spent heavily on fuel and repairs. With Indofast, per-bike costs are low and predictable, which helps us scale without stress.”",
+      "name": "Sanjeev",
+      "role": "Last-Mile Ops Head",
+      "art": "/media/home/B8Cpy7OUBcvMcgnBCHMC87o.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“Switching to EVs felt risky. But with Indofast’s support and savings from day one, it was the best decision we made. Now our fleet is lean, green, and running strong.”",
+      "name": "Neha",
+      "role": "City Fleet Supervisor",
+      "art": "/media/home/HYKWSZhx8Uj6dru17rTUYETHw.svg",
+      "portrait": "/media/partners/fleet-portrait-9.jpg"
+    },
+    {
+      "quote": "“Our riders used to lose up to 2 hours daily for charging. With Indofast’s swap system, they’re back on the road in minutes. That speed has changed how we run rentals.”",
+      "name": "Rahul",
+      "role": "Fleet Owner",
+      "art": "/media/home/8lueCtuMaZCw7KSuNQuIeaJ50U.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“Indofast made our EV transition simple and cost-effective. No battery capex, lower running costs, and now we run the most affordable rental service in our area.”",
+      "name": "Farhan",
+      "role": "EV Rental Operator",
+      "art": "/media/home/trayjfQMFTy6QzaPGf2LWBt1qE.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    }
+  ],
+  "setup": {
+    "label": "Set up fleet",
+    "summary": "Our streamlined three-step process is designed to get you operational with minimal friction.",
+    "icons": [
+      "/media/individuals/battery.svg",
+      "/media/individuals/stories.svg",
+      "/media/individuals/individuals.svg",
+      "/media/partners/fleet-framer-Bi70M.svg"
+    ],
+    "steps": [
+      {
+        "title": "Get Onboarded",
+        "body": "Join our network and power your fleet with zero upfront battery costs, reliable swap stations, and round-the-clock support. Getting started is quick, easy, and fully assisted.",
+        "video": "/media/partners/fleet-step-1.mp4"
+      },
+      {
+        "title": "Deploy EVs powered by Indofast Energy",
+        "body": "Power your EV operations with Indofast Energy. Our battery swapping service ensures your vehicles stay on the road with fast swaps, smart tracking, and seamless energy access.",
+        "video": "/media/partners/fleet-step-2.mp4"
+      },
+      {
+        "title": "Swap, drive, repeat — seamlessly",
+        "body": "Experience the freedom of uninterrupted mobility. With Indofast Energy’s intelligent battery swapping network, your EVs are always ready to go—no charging delays, no downtime.",
+        "video": "/media/partners/fleet-step-3.mp4"
+      }
+    ]
+  },
+  "baas": "/media/partners/fleet-swapping.svg",
+  "description": "Indofast Energy's Battery-as-a-Service (BaaS) model eliminates charging downtime, reduces total cost of ownership, and helps you deploy EVs at scale, without worrying about range or infrastructure.",
+  "logos": [
+    {
+      "image": "/media/home/NwRrsbtGVxk53SXOEbfE149y94U.jpg",
+      "label": "BGauss"
+    },
+    {
+      "image": "/media/home/vj0wqmfgoqTVGAVnqcwJcidH14.png",
+      "label": "BGauss"
+    },
+    {
+      "image": "/media/home/TOKnyboxmKRXVEmQfdLf70gQnDU.png",
+      "label": "BGauss"
+    },
+    {
+      "image": "/media/home/YPwzbern8SmOR8E6lpSTZM8WaJY.webp",
+      "label": "BGauss"
+    },
+    {
+      "image": "/media/home/awMPestUlQ5rMu9PkP9xoXa7OI.webp",
+      "label": "e-Sprinto"
+    },
+    {
+      "image": "/media/partners/fleet-partner-5.svg",
+      "label": "NXTE"
+    },
+    {
+      "image": "/media/home/JEpDdTSAcaMvKyB1deTKxSskNYU.jpg",
+      "label": "BGauss"
+    },
+    {
+      "image": "/media/home/zbWQVQ0l7zXc4FACwJ0Pvd4BjM.png",
+      "label": "BGauss"
+    }
+  ]
+}

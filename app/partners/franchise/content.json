@@ -1,0 +1,167 @@
+{
+  "name": "Franchise",
+  "title": "Your Space. Our Tech. Swap into the Future.",
+  "hero": "/media/partners/franchise-hero.png",
+  "mobile": "/media/partners/franchise-hero-mobile.png",
+  "intro": "Become Indofast Energy’s Franchise Partner. Low investment.  High growth.  Proven tech. We help you build a profitable EV business from day one.",
+  "features": ["Easy Setup", "High ROI", "Minimal Risk", "Growing Demand"],
+  "icons": [
+    "/media/individuals/battery.svg",
+    "/media/partners/fleet-framer-wbzRV.svg",
+    "/media/partners/franchise-framer-EGQUU.svg",
+    "/media/partners/franchise-framer-WLG7j.svg",
+    "/media/partners/fleet-framer-cu9UT.svg",
+    "/media/partners/franchise-framer-pg9cD.svg",
+    "/media/partners/fleet-framer-kirdR.svg"
+  ],
+  "benefitHeading": ["You are not just joining.", "You are leading."],
+  "storyHeading": [
+    "Hear how franchisees are building the",
+    "future of mobility with us."
+  ],
+  "storyLabel": "Hear from our Franchise Owners",
+  "benefits": [
+    {
+      "title": "High Returns",
+      "body": "Earn more from day one — our tech-enabled system and growing EV adoption make this a high-return opportunity with scalable benefits.",
+      "art": "/media/partners/franchise-benefit-wide0.png",
+      "mobile": "/media/partners/franchise-benefit-wide0.png"
+    },
+    {
+      "title": "Fast-growing sunrise sector",
+      "body": "Early movers win big in sunrise sectors.                   Ride the wave today!",
+      "art": "/media/partners/franchise-benefit-wide1.png",
+      "mobile": "/media/partners/franchise-benefit-wide1.png"
+    },
+    {
+      "title": "Smart Tech That Works for You",
+      "body": "Let the tech do the heavy lifting — track, manage, and grow your franchise effortlessly.",
+      "art": "/media/partners/franchise-benefit-wide2.png",
+      "mobile": "/media/partners/franchise-benefit-narrow2.png"
+    },
+    {
+      "title": "Turn Space into Income",
+      "body": "Your empty plot, parking, or shopfront could become a revenue-generating EV swap station",
+      "art": "/media/partners/franchise-benefit-wide3.png",
+      "mobile": "/media/partners/franchise-benefit-narrow3.png"
+    }
+  ],
+  "stories": [
+    {
+      "quote": "“Setup was quick, stress-free, and well-supported. Now I track swaps, earnings, and usage through my phone. It’s a smart way to earn from clean mobility with hardly any day-to-day hassle.”",
+      "name": "Pooja",
+      "role": "Boutique Owner + Station Operator",
+      "art": "/media/home/B8Cpy7OUBcvMcgnBCHMC87o.svg",
+      "portrait": "/media/partners/franchise-portrait-0.jpg"
+    },
+    {
+      "quote": "“I don’t worry about daily operations. Just basic checks and occasional cleaning the station runs quietly, cleanly, and reliably. It’s a low-intervention business that actually performs.”",
+      "name": "Zakir",
+      "role": "Retired Govt Employee + Partner",
+      "art": "/media/home/HYKWSZhx8Uj6dru17rTUYETHw.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“It’s so simple my family helps run it too. No fuel, no noise, and no emissions. Best part we started seeing returns within the very first month.”",
+      "name": "Vishal",
+      "role": "Family Business Owner",
+      "art": "/media/home/8lueCtuMaZCw7KSuNQuIeaJ50U.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“The plug-and-play setup made everything simple. I didn’t need much time or technical knowledge. Now, I earn steady returns week after week with very little daily involvement.”",
+      "name": "Jayant",
+      "role": "Station Owner",
+      "art": "/media/home/trayjfQMFTy6QzaPGf2LWBt1qE.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“Compared to petrol or other businesses, this needs almost no maintenance. Once the station is live, it runs itself. Indofast handles all tech issues — I just check the numbers and smile.”",
+      "name": "Manish",
+      "role": "Grocery Store Owner + Partner",
+      "art": "/media/home/B8Cpy7OUBcvMcgnBCHMC87o.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“Indofast guided me at every step from installation to branding to onboarding my first riders. I was new to EVs but felt confident and supported throughout the process.”",
+      "name": "Neha",
+      "role": "First-Time Franchise Owner",
+      "art": "/media/home/HYKWSZhx8Uj6dru17rTUYETHw.svg",
+      "portrait": "/media/partners/franchise-portrait-5.jpg"
+    },
+    {
+      "quote": "“This is by far the easiest franchise model I’ve tried. No logistics, no complex inventory just clean energy, a working system, and a steady stream of riders.”",
+      "name": "Kavya",
+      "role": "EV Enthusiast + Franchisee",
+      "art": "/media/home/8lueCtuMaZCw7KSuNQuIeaJ50U.svg",
+      "portrait": "/media/partners/franchise-portrait-6.jpg"
+    },
+    {
+      "quote": "“The station runs on smart tech. I check live swap data, earnings, and even battery health from my dashboard. It’s modern, efficient, and satisfying to manage.”",
+      "name": "Sahil",
+      "role": "Tech Professional + Franchisee",
+      "art": "/media/home/trayjfQMFTy6QzaPGf2LWBt1qE.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“Indofast helped me set up the swap station quickly. From the layout to the rider flow, everything was guided clearly. I just had to say yes and follow their process — now I earn daily with minimal effort.”",
+      "name": "Ritika",
+      "role": "Franchise Owner",
+      "art": "/media/home/B8Cpy7OUBcvMcgnBCHMC87o.svg",
+      "portrait": "/media/partners/franchise-portrait-8.jpg"
+    },
+    {
+      "quote": "“This station doesn’t need daily attention. It runs smoothly, and I receive consistent income. As a side business, it’s been one of the easiest and most rewarding I’ve started.”",
+      "name": "Raj",
+      "role": "Franchisee",
+      "art": "/media/home/HYKWSZhx8Uj6dru17rTUYETHw.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“No need to hire staff or manage long hours. I handle maintenance myself, and the station earns on its own. It feels like smart, sustainable passive income.”",
+      "name": "Sharad",
+      "role": "Local Shop Owner",
+      "art": "/media/home/8lueCtuMaZCw7KSuNQuIeaJ50U.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    },
+    {
+      "quote": "“Setup was quick and smooth. The rider flow is steady, and earnings are consistent. It’s a dependable business that doesn’t eat into my main job or time.”",
+      "name": "Farzana",
+      "role": "Women Entrepreneur",
+      "art": "/media/home/trayjfQMFTy6QzaPGf2LWBt1qE.svg",
+      "portrait": "/media/partners/fleet-portrait-0.jpg"
+    }
+  ],
+  "setup": {
+    "label": "Set up Franchise",
+    "summary": "Our streamlined four-step process is designed to get you operational with minimal friction.",
+    "icons": [
+      "/media/individuals/battery.svg",
+      "/media/individuals/stories.svg",
+      "/media/partners/fleet-framer-cu9UT.svg",
+      "/media/partners/franchise-framer-Q8WQh.svg"
+    ],
+    "steps": [
+      {
+        "title": "Sign Up",
+        "body": "Sign up for our franchise program. Our representative will connect with you within a few days to guide you through the onboarding process.",
+        "video": "/media/partners/fleet-step-1.mp4"
+      },
+      {
+        "title": "Get Trained",
+        "body": "As a franchise owner, you'll receive hands-on training on every aspect of the business—battery handling, safety protocols, software usage, reporting, and customer support",
+        "video": "/media/partners/franchise-step-2.mp4"
+      },
+      {
+        "title": "Set Up Station",
+        "body": "From site assessment to equipment installation, we’ll guide you every step of the way. Our operations team ensures your station setup is smooth, compliant, and ready for action",
+        "video": "/media/partners/fleet-step-3.mp4"
+      },
+      {
+        "title": "Start Earning",
+        "body": "With Indofast Energy’s seamless battery swapping system, your journey stays continuous, efficient, and hassle-free.",
+        "video": "/media/partners/franchise-step-4.mp4"
+      }
+    ]
+  }
+}

@@ -1,0 +1,30 @@
+[hidden],html:not([data-menu-open]) [data-mobile-open],html[data-menu-open] [data-mobile-closed]{display:none!important}
+[data-mobile-open]{animation:menu-appear .22s ease-out}
+#partner-overlay{position:fixed;z-index:30}
+#partner-overlay:not([hidden]){animation:menu-appear .18s ease-out}
+@keyframes menu-appear{from{opacity:0;transform:translateY(-5px)}}
+[data-ticker-direction] > li{flex-shrink:0}
+[data-ticker-direction]{justify-content:flex-start!important}
+[data-framer-name="FAQ-List"] [role="button"],.framer-yvbjC,.framer-1cgri23,[data-partner-toggle]{cursor:pointer}
+[data-framer-name="FAQ-List"] [aria-pressed="true"] h6{color:#e2e419!important}
+[data-framer-name="FAQ-List"] [aria-pressed="false"] h6{color:#949494!important}
+[data-framer-name="FAQ-List"] [aria-pressed="false"] .framer-3ch3of{--43q7um:#484849!important}
+[data-framer-name="FAQ-List"] [aria-pressed="true"] .framer-3ch3of{--43q7um:#e2e419!important}
+.framer-yvbjC .framer-iucrfr{transition:opacity .25s,transform .25s}
+.framer-yvbjC[aria-expanded="true"] .framer-iucrfr{height:auto;opacity:1}
+@media(prefers-reduced-motion:reduce){
+  [data-rise],[data-scroll-rise],[data-framer-name="Progress"]>div{opacity:1!important;transform:none!important;transition:none!important}
+  #partner-overlay,[data-mobile-open]{animation:none!important}
+}
+.framer-yvbjC[aria-expanded="true"] .framer-k5q35v h6{color:#e2e419!important}
+.framer-yvbjC[aria-expanded="true"] .framer-iucrfr{animation:answer-in .25s ease-out}
+@keyframes answer-in{from{opacity:0;transform:translateY(-5px)}}
+a.framer-YXdWQ{transition:background-color .2s ease}
+a.framer-YXdWQ:hover{background-color:#b5ba1e!important}
+[data-partner-toggle][aria-expanded="true"] .framer-text,.framer-FKCk9:hover .framer-text{color:#fff!important}
+.framer-OyxVV{transition:background-color .24s}
+.framer-OyxVV:is(:hover,:focus-visible){background-color:#e9e96e!important}
+.framer-OyxVV:is(:hover,:focus-visible) p{color:#1b1b1b!important}
+.framer-OyxVV .framer-dwqwe1{transition:width .28s,height .28s,transform .28s}
+.framer-OyxVV:is(:hover,:focus-visible) .framer-dwqwe1{place-content:flex-end;align-items:flex-end;bottom:0;height:176px;left:auto;right:-16px;top:auto;width:120%;z-index:2;transform:none!important}
+.framer-OyxVV:is(:hover,:focus-visible) .framer-1l62t01{order:0}

@@ -1,0 +1,271 @@
+.contact-content {
+  background: #171719;
+  width: 100%;
+}
+.contact-ui {
+  --accent: #e2e419;
+  max-width: 1200px;
+  width: calc(100% - 32px);
+  margin: auto;
+  padding: 68px 0 128px;
+  font:
+    400 16px/1.3 "Anek Latin",
+    sans-serif;
+  letter-spacing: -0.02em;
+  color: white;
+}
+.contact-ui :is(h1, h2, p) {
+  margin: 0;
+  font-family: inherit;
+  font-weight: 400;
+}
+.contact-panel {
+  background:
+    url(/media/contact/stroke.svg) right -141px bottom -313px / 851px 663px
+      no-repeat,
+    linear-gradient(108deg, #6567a3, rgba(224, 227, 25, 0.64));
+  border-radius: 24px;
+}
+.connect {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 400px;
+  gap: 64px;
+  padding: 64px 96px 64px 64px;
+}
+.contact-ui h1 {
+  width: fit-content;
+  font-size: 50.512px;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  background: linear-gradient(110deg, #fff, #fff566);
+  background-clip: text;
+  color: transparent;
+  margin-bottom: 40px;
+}
+.support-row {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+}
+.support-row + .support-row {
+  margin-top: 24px;
+}
+.support-row > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.support-row img,
+.enquiry-field img {
+  width: 24px;
+  height: 24px;
+  flex: none;
+}
+.contact-ui img[src$=".svg"],
+.contact-ui img[src^="data:image/svg"] {
+  filter: brightness(0) saturate(100%) invert(91%) sepia(91%) saturate(1219%)
+    hue-rotate(9deg);
+}
+.contact-ui a {
+  color: inherit;
+  text-decoration: none;
+}
+.contact-ui a:hover {
+  text-decoration: underline;
+}
+.support a[href^="mailto"] {
+  color: var(--accent);
+}
+.support address {
+  font-style: normal;
+}
+.support address p {
+  margin-top: 10px;
+}
+.support address span {
+  display: block;
+}
+.support address + address {
+  margin-top: 32px;
+}
+.enquiry {
+  min-width: 0;
+  padding: 32px;
+  border-radius: 16px;
+  background: rgba(38, 36, 43, 0.76);
+  backdrop-filter: blur(4px);
+}
+.enquiry h2 {
+  font-size: 28.432px;
+  line-height: 1.2;
+  letter-spacing: -0.04em;
+  margin-bottom: 32px;
+}
+.enquiry-field {
+  display: flex;
+  gap: 24px;
+  align-items: flex-start;
+  margin-bottom: 8px;
+}
+.enquiry-field img {
+  margin-top: 8px;
+}
+.enquiry-field > div {
+  flex: 1;
+  min-width: 0;
+}
+.enquiry :is(input, textarea) {
+  display: block;
+  box-sizing: border-box;
+  width: 100%;
+  border: 1px solid #ffffff20;
+  border-radius: 8px;
+  background: transparent;
+  color: white;
+  padding: 12px;
+  font:
+    400 14px/16px "Anek Latin",
+    sans-serif;
+  transition: border-color 0.2s;
+}
+.enquiry input {
+  height: 40px;
+}
+.enquiry textarea {
+  height: 100px;
+  resize: vertical;
+}
+.enquiry ::placeholder {
+  color: #b7b7b7;
+}
+.enquiry [aria-invalid="true"] {
+  border-color: #ffb4a6;
+}
+.enquiry small {
+  color: #ffd4cb;
+}
+.contact-ui :focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.enquiry button {
+  display: block;
+  margin-left: auto;
+  width: 150px;
+  max-width: 100%;
+  height: 40px;
+  border: 0;
+  border-radius: 24px;
+  color: #171719;
+  background: var(--accent);
+  font:
+    500 14px "Anek Latin",
+    sans-serif;
+  cursor: pointer;
+  transition:
+    filter 0.2s,
+    transform 0.2s;
+}
+.enquiry button:hover {
+  filter: brightness(1.08);
+}
+.enquiry button:active {
+  transform: scale(0.97);
+}
+.enquiry button:disabled {
+  opacity: 0.7;
+  cursor: wait;
+}
+.enquiry [role="status"]:not(:empty) {
+  margin-top: 16px;
+  animation: contact-feedback 0.2s ease-out;
+  overflow-wrap: anywhere;
+}
+@keyframes contact-feedback {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+.finder {
+  position: relative;
+  padding: 0 95px 0 64px;
+  margin-top: 10px;
+}
+.finder iframe {
+  display: block;
+  border: 0;
+  width: 100%;
+  height: 665px;
+  border-radius: 28px;
+}
+.finder a {
+  position: absolute;
+  bottom: 10px;
+  right: 10px;
+  background: #242428;
+  color: var(--accent);
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+}
+[data-framer-root]:has(.contact-ui) a[href="/contactus"] p {
+  color: #e2e419 !important;
+}
+@media (min-width: 810px) and (max-width: 1199px) {
+  .contact-ui {
+    font-size: 14.4px;
+    padding-top: 16px;
+  }
+  .connect {
+    grid-template-columns: 1fr 1fr;
+    gap: 24px;
+    padding: 32px 48px;
+  }
+  .contact-ui h1 {
+    font-size: 40.48px;
+  }
+  .enquiry h2 {
+    font-size: 22.72px;
+  }
+}
+@media (max-width: 809px) {
+  .contact-ui {
+    font-size: 13.44px;
+    padding-top: 84px;
+  }
+  .connect {
+    padding: 24px;
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .contact-ui h1 {
+    font-size: 24.32px;
+  }
+  .support-row + .support-row {
+    margin-top: 16px;
+  }
+  .enquiry {
+    padding: 24px;
+  }
+  .enquiry h2 {
+    font-size: 18.24px;
+  }
+  .enquiry-field img {
+    display: none;
+  }
+  .finder {
+    padding: 24px 10px 48px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .enquiry * {
+    transition: none !important;
+    animation: none !important;
+  }
+  .enquiry button:active {
+    transform: none;
+  }
+}

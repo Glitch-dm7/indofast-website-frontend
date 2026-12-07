@@ -1,0 +1,302 @@
+{
+  "open": {
+    "2": {
+      "bangalore": {
+        "investment": 1550000,
+        "roi": 14,
+        "earnings": 2640000
+      },
+      "hyderabad": {
+        "investment": 1470000,
+        "roi": 12,
+        "earnings": 2340000
+      },
+      "chennai": {
+        "investment": 1275000,
+        "roi": 17,
+        "earnings": 2340000
+      },
+      "delhi": {
+        "investment": 887000,
+        "roi": 27,
+        "earnings": 2100000
+      },
+      "noida": {
+        "investment": 1360000,
+        "roi": 19,
+        "earnings": 2640000
+      },
+      "gurgaon": {
+        "investment": 1325000,
+        "roi": 23,
+        "earnings": 2880000
+      },
+      "jaipur": {
+        "investment": 1025000,
+        "roi": 30,
+        "earnings": 2580000
+      }
+    },
+    "4": {
+      "bangalore": {
+        "investment": 2525000,
+        "roi": 22,
+        "earnings": 5280000
+      },
+      "hyderabad": {
+        "investment": 2075000,
+        "roi": 25,
+        "earnings": 4680000
+      },
+      "chennai": {
+        "investment": 2005000,
+        "roi": 27,
+        "earnings": 4680000
+      },
+      "delhi": {
+        "investment": 1720000,
+        "roi": 29,
+        "earnings": 4200000
+      },
+      "noida": {
+        "investment": 2312000,
+        "roi": 26,
+        "earnings": 5280000
+      },
+      "gurgaon": {
+        "investment": 2326000,
+        "roi": 30,
+        "earnings": 5760000
+      },
+      "jaipur": {
+        "investment": 2116000,
+        "roi": 29,
+        "earnings": 5160000
+      }
+    },
+    "6": {
+      "bangalore": {
+        "investment": 3875000,
+        "roi": 21,
+        "earnings": 7920000
+      },
+      "hyderabad": {
+        "investment": 3350000,
+        "roi": 22,
+        "earnings": 7020000
+      },
+      "chennai": {
+        "investment": 3150000,
+        "roi": 25,
+        "earnings": 7020000
+      },
+      "delhi": {
+        "investment": 2420000,
+        "roi": 32,
+        "earnings": 6300000
+      },
+      "noida": {
+        "investment": 3550000,
+        "roi": 25,
+        "earnings": 7920000
+      },
+      "gurgaon": {
+        "investment": 3350000,
+        "roi": 32,
+        "earnings": 8640000
+      },
+      "jaipur": {
+        "investment": 2905000,
+        "roi": 33,
+        "earnings": 7740000
+      }
+    },
+    "8": {
+      "bangalore": {
+        "investment": 4397500,
+        "roi": 28,
+        "earnings": 10560000
+      },
+      "hyderabad": {
+        "investment": 3872500,
+        "roi": 28,
+        "earnings": 9360000
+      },
+      "chennai": {
+        "investment": 3672500,
+        "roi": 31,
+        "earnings": 9360000
+      },
+      "delhi": {
+        "investment": 2942500,
+        "roi": 37,
+        "earnings": 8400000
+      },
+      "noida": {
+        "investment": 4072500,
+        "roi": 32,
+        "earnings": 10560000
+      },
+      "gurgaon": {
+        "investment": 3872500,
+        "roi": 39,
+        "earnings": 11520000
+      },
+      "jaipur": {
+        "investment": 3427500,
+        "roi": 40,
+        "earnings": 10320000
+      }
+    }
+  },
+  "close": {
+    "2": {
+      "bangalore": {
+        "investment": 1400000,
+        "roi": 16,
+        "earnings": 2520000
+      },
+      "hyderabad": {
+        "investment": 1320000,
+        "roi": 14,
+        "earnings": 2220000
+      },
+      "chennai": {
+        "investment": 1125000,
+        "roi": 19,
+        "earnings": 2220000
+      },
+      "delhi": {
+        "investment": 737000,
+        "roi": 34,
+        "earnings": 1980000
+      },
+      "noida": {
+        "investment": 1210000,
+        "roi": 22,
+        "earnings": 2520000
+      },
+      "gurgaon": {
+        "investment": 1175000,
+        "roi": 27,
+        "earnings": 2760000
+      },
+      "jaipur": {
+        "investment": 875000,
+        "roi": 36,
+        "earnings": 2460000
+      }
+    },
+    "4": {
+      "bangalore": {
+        "investment": 2299000,
+        "roi": 24,
+        "earnings": 5040000
+      },
+      "hyderabad": {
+        "investment": 1849000,
+        "roi": 28,
+        "earnings": 4440000
+      },
+      "chennai": {
+        "investment": 1779000,
+        "roi": 30,
+        "earnings": 4440000
+      },
+      "delhi": {
+        "investment": 1494000,
+        "roi": 33,
+        "earnings": 3960000
+      },
+      "noida": {
+        "investment": 2086000,
+        "roi": 28,
+        "earnings": 5040000
+      },
+      "gurgaon": {
+        "investment": 2100000,
+        "roi": 33,
+        "earnings": 5520000
+      },
+      "jaipur": {
+        "investment": 1890000,
+        "roi": 32,
+        "earnings": 4920000
+      }
+    },
+    "6": {
+      "bangalore": {
+        "investment": 3470000,
+        "roi": 24,
+        "earnings": 7560000
+      },
+      "hyderabad": {
+        "investment": 2945000,
+        "roi": 25,
+        "earnings": 6660000
+      },
+      "chennai": {
+        "investment": 2745000,
+        "roi": 29,
+        "earnings": 6660000
+      },
+      "delhi": {
+        "investment": 2015000,
+        "roi": 39,
+        "earnings": 5940000
+      },
+      "noida": {
+        "investment": 3145000,
+        "roi": 28,
+        "earnings": 7560000
+      },
+      "gurgaon": {
+        "investment": 2945000,
+        "roi": 36,
+        "earnings": 8280000
+      },
+      "jaipur": {
+        "investment": 2500000,
+        "roi": 39,
+        "earnings": 7380000
+      }
+    },
+    "8": {
+      "bangalore": {
+        "investment": 3861888,
+        "roi": 32,
+        "earnings": 10080000
+      },
+      "hyderabad": {
+        "investment": 3336888,
+        "roi": 33,
+        "earnings": 8880000
+      },
+      "chennai": {
+        "investment": 3136888,
+        "roi": 37,
+        "earnings": 8880000
+      },
+      "delhi": {
+        "investment": 2406888,
+        "roi": 46,
+        "earnings": 7920000
+      },
+      "noida": {
+        "investment": 3536888,
+        "roi": 37,
+        "earnings": 10080000
+      },
+      "gurgaon": {
+        "investment": 3336888,
+        "roi": 46,
+        "earnings": 11040000
+      },
+      "jaipur": {
+        "investment": 2891888,
+        "roi": 48,
+        "earnings": 9840000
+      }
+    }
+  }
+}

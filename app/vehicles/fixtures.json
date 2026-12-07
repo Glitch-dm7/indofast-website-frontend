@@ -1,0 +1,146 @@
+{
+  "categories": [
+    {
+      "id": "e-bike",
+      "label": "E-Bike",
+      "image": "/media/vehicles/e-bike.png"
+    },
+    {
+      "id": "e-auto",
+      "label": "E-Auto",
+      "image": "/media/vehicles/e-auto.png"
+    },
+    {
+      "id": "e-loader",
+      "label": "E-Loader",
+      "image": "/media/vehicles/e-loader.png"
+    },
+    {
+      "id": "e-rickshaw",
+      "label": "E-Rickshaw",
+      "image": "/media/vehicles/e-rickshaw.png"
+    },
+    {
+      "id": "retrofit",
+      "label": "Retrofit",
+      "image": "/media/vehicles/retrofit.png"
+    }
+  ],
+  "items": [
+    {
+      "slug": "roamy-sl",
+      "model": "Roamy SL",
+      "brand": "eSprinto",
+      "category": "e-bike",
+      "rangeKm": 70.0,
+      "speedKph": 25.0,
+      "cover": "/media/vehicles/roamy-sl-cover.webp",
+      "photos": [
+        "/media/vehicles/roamy-sl-1.webp",
+        "/media/vehicles/roamy-sl-2.webp",
+        "/media/vehicles/roamy-sl-3.webp",
+        "/media/vehicles/roamy-sl-cover.webp"
+      ]
+    },
+    {
+      "slug": "jmt-1000-sw",
+      "model": "JMT 1000 SW",
+      "brand": "Jitendra",
+      "category": "e-bike",
+      "rangeKm": 80.0,
+      "speedKph": 49.0,
+      "cover": "/media/vehicles/jmt-1000-sw-cover.webp",
+      "photos": [
+        "/media/vehicles/jmt-1000-sw-cover.webp",
+        "/media/vehicles/jmt-1000-sw-2.webp",
+        "/media/vehicles/jmt-1000-sw-3.webp",
+        "/media/vehicles/jmt-1000-sw-4.webp"
+      ]
+    },
+    {
+      "slug": "akx",
+      "model": "AKX",
+      "brand": "Emobi",
+      "category": "e-bike",
+      "rangeKm": 96.0,
+      "speedKph": 53.0,
+      "cover": "/media/vehicles/akx-cover.webp",
+      "photos": [
+        "/media/vehicles/akx-1.webp",
+        "/media/vehicles/akx-2.webp",
+        "/media/vehicles/akx-3.webp"
+      ]
+    },
+    {
+      "slug": "vx1",
+      "model": "VX1",
+      "brand": "Comptech",
+      "category": "e-bike",
+      "rangeKm": 70.0,
+      "speedKph": 60.0,
+      "cover": "/media/vehicles/vx1-cover.webp",
+      "photos": [
+        "/media/vehicles/vx1-1.webp",
+        "/media/vehicles/vx1-2.webp",
+        "/media/vehicles/vx1-3.webp",
+        "/media/vehicles/vx1-4.webp"
+      ]
+    },
+    {
+      "slug": "ape-ecity-lx-max-2d",
+      "model": "Ape eCity LX Max - 2D",
+      "brand": "PVPL",
+      "category": "e-auto",
+      "rangeKm": 68.29,
+      "speedKph": 49.0,
+      "cover": "/media/vehicles/ape-ecity-lx-max-2d-1.webp",
+      "photos": [
+        "/media/vehicles/ape-ecity-lx-max-2d-1.webp",
+        "/media/vehicles/ape-ecity-lx-max-2d-2.webp"
+      ]
+    },
+    {
+      "slug": "stream-atr",
+      "model": "Stream ATR",
+      "brand": "OSM",
+      "category": "e-auto",
+      "rangeKm": 71.0,
+      "speedKph": 45.0,
+      "cover": "/media/vehicles/ape-ecity-lx-max-2d-1.webp",
+      "photos": ["/media/vehicles/ape-ecity-lx-max-2d-1.webp"]
+    },
+    {
+      "slug": "ape-extra-lx-max-3d",
+      "model": "Ape eXtra LX Max - 3D",
+      "brand": "PVPL",
+      "category": "e-loader",
+      "rangeKm": 83.8,
+      "speedKph": 50.0,
+      "cover": "/media/vehicles/ape-extra-lx-max-3d-1.webp",
+      "photos": ["/media/vehicles/ape-extra-lx-max-3d-1.webp"]
+    },
+    {
+      "slug": "sample-rickshaw",
+      "model": "E-Rickshaw",
+      "brand": "Demo model",
+      "category": "e-rickshaw",
+      "rangeKm": null,
+      "speedKph": null,
+      "cover": "/media/vehicles/e-rickshaw.png",
+      "photos": ["/media/vehicles/e-rickshaw.png"]
+    },
+    {
+      "slug": "honda-activa",
+      "model": "Honda Activa",
+      "brand": "Green Tiger",
+      "category": "retrofit",
+      "rangeKm": 67.0,
+      "speedKph": 60.0,
+      "cover": "/media/vehicles/honda-activa-1.webp",
+      "photos": [
+        "/media/vehicles/honda-activa-1.webp",
+        "/media/vehicles/honda-activa-2.webp"
+      ]
+    }
+  ]
+}
