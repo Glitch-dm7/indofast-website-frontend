@@ -39,7 +39,7 @@ export default function Footer() {
                   </a>
                 </div>
                 <div className={"framer-1s1tr8k-container"}>
-                  <a className={"framer-FKCk9 framer-TPJDz framer-1jss1hi framer-v-1jss1hi framer-yxwgyy"} data-framer-name={"Default"} href={"https://indofastenergy.com/career"} style={{"backgroundColor": "rgba(0, 0, 0, 0)", "borderBottomLeftRadius": "60px", "borderBottomRightRadius": "60px", "borderTopLeftRadius": "60px", "borderTopRightRadius": "60px"} as CSSProperties}>
+                  <a className={"framer-FKCk9 framer-TPJDz framer-1jss1hi framer-v-1jss1hi framer-yxwgyy"} data-framer-name={"Default"} href={"/career"} style={{"backgroundColor": "rgba(0, 0, 0, 0)", "borderBottomLeftRadius": "60px", "borderBottomRightRadius": "60px", "borderTopLeftRadius": "60px", "borderTopRightRadius": "60px"} as CSSProperties}>
                     <div className={"framer-qdvu59"} data-framer-component-type={"RichTextContainer"} style={{"--extracted-r6o4lv": "var(--token-39fbc9c8-97c5-4bbc-b129-5ecae9d582d4, rgb(121, 123, 123))", "transform": "none"} as CSSProperties}>
                       <p className={"framer-text framer-styles-preset-1eh4kgx"} style={{"--framer-text-color": "var(--extracted-r6o4lv, var(--token-39fbc9c8-97c5-4bbc-b129-5ecae9d582d4, rgb(121, 123, 123)))"} as CSSProperties}>Career</p>
                     </div>
@@ -189,7 +189,7 @@ export default function Footer() {
                   </a>
                 </div>
                 <div className={"framer-1s1tr8k-container"}>
-                  <a className={"framer-FKCk9 framer-TPJDz framer-1jss1hi framer-v-1jss1hi framer-yxwgyy"} data-framer-name={"Default"} href={"https://indofastenergy.com/career"} style={{"backgroundColor": "rgba(0, 0, 0, 0)", "borderBottomLeftRadius": "60px", "borderBottomRightRadius": "60px", "borderTopLeftRadius": "60px", "borderTopRightRadius": "60px"} as CSSProperties}>
+                  <a className={"framer-FKCk9 framer-TPJDz framer-1jss1hi framer-v-1jss1hi framer-yxwgyy"} data-framer-name={"Default"} href={"/career"} style={{"backgroundColor": "rgba(0, 0, 0, 0)", "borderBottomLeftRadius": "60px", "borderBottomRightRadius": "60px", "borderTopLeftRadius": "60px", "borderTopRightRadius": "60px"} as CSSProperties}>
                     <div className={"framer-qdvu59"} data-framer-component-type={"RichTextContainer"} style={{"--extracted-r6o4lv": "var(--token-39fbc9c8-97c5-4bbc-b129-5ecae9d582d4, rgb(121, 123, 123))", "transform": "none"} as CSSProperties}>
                       <p className={"framer-text framer-styles-preset-1eh4kgx"} style={{"--framer-text-color": "var(--extracted-r6o4lv, var(--token-39fbc9c8-97c5-4bbc-b129-5ecae9d582d4, rgb(121, 123, 123)))"} as CSSProperties}>Career</p>
                     </div>
