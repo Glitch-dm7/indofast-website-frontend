@@ -1,0 +1,31 @@
+[
+  {
+    "title": "Privacy & Policy",
+    "id": "privacy-policy",
+    "slugs": [
+      "privacy-policy-swap-easi-app",
+      "privacy-policy-service",
+      "privacy-policy-rider-app",
+      "privacy-policy-partner-app",
+      "quality-policy-2"
+    ]
+  },
+  {
+    "title": "Terms & Conditions",
+    "id": "terms-and-conditions",
+    "slugs": [
+      "terms-and-conditions-swap-easi-app",
+      "terms-and-conditions-service-app",
+      "terms-and-conditions-rider-app",
+      "terms-and-conditions-partner-app",
+      "terms-and-conditions-fleet-app"
+    ]
+  },
+  {
+    "title": "Help",
+    "id": "terms-and-conditions-1",
+    "slugs": [
+      "faq"
+    ]
+  }
+]
