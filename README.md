@@ -81,3 +81,7 @@ The Join Us link scrolls to the enquiry form. Switching between two and three wh
 The /join route supports Individuals, Fleet and Franchise enquiries. Edit fields, OEM lists, options and validation in app/join/fields.ts. Each partner type keeps its own draft when switching tabs. Switching vehicle type clears the OEM selection. The partner-form animation and tab transitions respect reduced motion.
 
 Set JOIN_ENQUIRY_URL to the approved HTTPS intake endpoint to enable delivery. POST /api/join sends a JSON object containing the selected partner type and its fields. Successful upstream responses confirm acceptance. Unavailable delivery preserves the draft. Run tests/join.py with Python Playwright against a local production server on port 3201. The test intercepts successful submissions.
+
+## Career
+
+The /career route uses the shared heading spring and responsive workplace artwork. Open positions lead to the company LinkedIn page. The careers enquiry requires a name and email, with optional phone and message fields. Configure CAREER_ENQUIRY_URL with the approved HTTPS intake endpoint for delivery. Run tests/career.py against a production server on port 3201 to check navigation, responsive layout, motion preferences and mocked delivery.

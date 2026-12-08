@@ -8,7 +8,8 @@ export function SiteShell({
   page,
   children,
 }: {
-  page: "home" | "about" | "partners" | "vehicles" | "contact" | "join";
+  page:
+    "home" | "about" | "partners" | "vehicles" | "contact" | "join" | "career";
   children: React.ReactNode;
 }) {
   return (
@@ -30,7 +31,7 @@ export function SiteShell({
                 ? "contact-content"
                 : page === "vehicles"
                   ? "vehicle-content"
-                  : page === "partners"
+                  : page === "partners" || page === "career"
                     ? "partner-content"
                     : "framer-ze3vmm"
           }
