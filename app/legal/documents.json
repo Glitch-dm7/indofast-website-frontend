@@ -1,0 +1,176 @@
+[
+  {
+    "slug": "quality-policy-2",
+    "category": "Quality Policy",
+    "title": "Privacy Policy",
+    "date": "12 May 2026",
+    "version": "POL-IAC-01-R00",
+    "previous": null,
+    "next": {
+      "label": "Frequently Asked Questions ›",
+      "href": "/legal/faq"
+    }
+  },
+  {
+    "slug": "faq",
+    "category": "Frequently Asked Questions",
+    "title": "FAQ",
+    "date": "7 Jul 2025",
+    "version": "N/A",
+    "previous": {
+      "label": "‹ Quality Policy",
+      "href": "/legal/quality-policy-2"
+    },
+    "next": {
+      "label": "Swap EASI App ›",
+      "href": "/legal/terms-and-conditions-swap-easi-app"
+    }
+  },
+  {
+    "slug": "terms-and-conditions-swap-easi-app",
+    "category": "Swap EASI App",
+    "title": "Terms and Conditions",
+    "date": "26 Aug 2024",
+    "version": "ISEPL Legal 19122024",
+    "previous": {
+      "label": "‹ Frequently Asked Questions",
+      "href": "/legal/faq"
+    },
+    "next": {
+      "label": "Service App ›",
+      "href": "/legal/terms-and-conditions-service-app"
+    }
+  },
+  {
+    "slug": "terms-and-conditions-service-app",
+    "category": "Service App",
+    "title": "Terms and Conditions",
+    "date": "26 Aug 2024",
+    "version": "ISEPL Legal 19122024",
+    "previous": {
+      "label": "‹ Swap EASI App",
+      "href": "/legal/terms-and-conditions-swap-easi-app"
+    },
+    "next": {
+      "label": "Rider App ›",
+      "href": "/legal/terms-and-conditions-rider-app"
+    }
+  },
+  {
+    "slug": "terms-and-conditions-rider-app",
+    "category": "Rider App",
+    "title": "Terms and Conditions",
+    "date": "26 Aug 2024",
+    "version": "ISEPL Legal 19122024",
+    "previous": {
+      "label": "‹ Service App",
+      "href": "/legal/terms-and-conditions-service-app"
+    },
+    "next": {
+      "label": "Partner App ›",
+      "href": "/legal/terms-and-conditions-partner-app"
+    }
+  },
+  {
+    "slug": "terms-and-conditions-partner-app",
+    "category": "Partner App",
+    "title": "Terms and Conditions",
+    "date": "26 Aug 2024",
+    "version": "ISEPL Legal 19122024",
+    "previous": {
+      "label": "‹ Rider App",
+      "href": "/legal/terms-and-conditions-rider-app"
+    },
+    "next": {
+      "label": "Fleet App ›",
+      "href": "/legal/terms-and-conditions-fleet-app"
+    }
+  },
+  {
+    "slug": "terms-and-conditions-fleet-app",
+    "category": "Fleet App",
+    "title": "Terms and Conditions",
+    "date": "26 Aug 2024",
+    "version": "ISEPL Legal 19122024",
+    "previous": {
+      "label": "‹ Partner App",
+      "href": "/legal/terms-and-conditions-partner-app"
+    },
+    "next": {
+      "label": "Swap EASI App ›",
+      "href": "/legal/privacy-policy-swap-easi-app"
+    }
+  },
+  {
+    "slug": "privacy-policy-swap-easi-app",
+    "category": "Swap EASI App",
+    "title": "Privacy Policy",
+    "date": "26 Aug 2024",
+    "version": "ISEPL Legal 19122024",
+    "previous": {
+      "label": "‹ Fleet App",
+      "href": "/legal/terms-and-conditions-fleet-app"
+    },
+    "next": {
+      "label": "Service ›",
+      "href": "/legal/privacy-policy-service"
+    }
+  },
+  {
+    "slug": "privacy-policy-service",
+    "category": "Service",
+    "title": "Privacy Policy",
+    "date": "26 Aug 2024",
+    "version": "ISEPL Legal 19122024",
+    "previous": {
+      "label": "‹ Swap EASI App",
+      "href": "/legal/privacy-policy-swap-easi-app"
+    },
+    "next": {
+      "label": "Rider App ›",
+      "href": "/legal/privacy-policy-rider-app"
+    }
+  },
+  {
+    "slug": "privacy-policy-rider-app",
+    "category": "Rider App",
+    "title": "Privacy Policy",
+    "date": "26 Aug 2024",
+    "version": "ISEPL Legal 19122024",
+    "previous": {
+      "label": "‹ Service",
+      "href": "/legal/privacy-policy-service"
+    },
+    "next": {
+      "label": "Partner App ›",
+      "href": "/legal/privacy-policy-partner-app"
+    }
+  },
+  {
+    "slug": "privacy-policy-partner-app",
+    "category": "Partner App",
+    "title": "Privacy Policy",
+    "date": "26 Aug 2024",
+    "version": "ISEPL Legal 19122024",
+    "previous": {
+      "label": "‹ Rider App",
+      "href": "/legal/privacy-policy-rider-app"
+    },
+    "next": {
+      "label": "Fleet App ›",
+      "href": "/legal/privacy-policy-fleet-app"
+    }
+  },
+  {
+    "slug": "privacy-policy-fleet-app",
+    "category": "Fleet App",
+    "title": "Privacy Policy",
+    "date": "26 Aug 2024",
+    "version": "ISEPL Legal 19122024",
+    "previous": {
+      "label": "‹ Partner App",
+      "href": "/legal/privacy-policy-partner-app"
+    },
+    "next": null
+  }
+]
