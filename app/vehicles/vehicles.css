@@ -228,7 +228,7 @@
   scrollbar-width: none;
   border-radius: 8px;
 }
-.vehicle-photos img {
+.vehicle-photo {
   flex: 0 0 100%;
   width: 100%;
   object-fit: cover;
