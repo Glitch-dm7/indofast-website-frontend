@@ -9,7 +9,14 @@ export function SiteShell({
   children,
 }: {
   page:
-    "home" | "about" | "partners" | "vehicles" | "contact" | "join" | "career";
+    | "home"
+    | "about"
+    | "partners"
+    | "vehicles"
+    | "contact"
+    | "join"
+    | "career"
+    | "legal";
   children: React.ReactNode;
 }) {
   return (
@@ -25,15 +32,17 @@ export function SiteShell({
         <Header />
         <main
           className={
-            page === "about"
-              ? "about-content"
-              : page === "contact" || page === "join"
-                ? "contact-content"
-                : page === "vehicles"
-                  ? "vehicle-content"
-                  : page === "partners" || page === "career"
-                    ? "partner-content"
-                    : "framer-ze3vmm"
+            page === "legal"
+              ? "legal-shell"
+              : page === "about"
+                ? "about-content"
+                : page === "contact" || page === "join"
+                  ? "contact-content"
+                  : page === "vehicles"
+                    ? "vehicle-content"
+                    : page === "partners" || page === "career"
+                      ? "partner-content"
+                      : "framer-ze3vmm"
           }
           data-framer-name="Container"
         >
