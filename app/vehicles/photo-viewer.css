@@ -1,0 +1,186 @@
+.vehicle-photo {
+  position: relative;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0;
+  border: none;
+  background: none;
+  cursor: pointer;
+}
+.vehicle-photo:focus-visible {
+  outline-offset: -3px;
+}
+.vehicle-photo img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.vehicle-photo span {
+  position: absolute;
+  inset: 0;
+  display: grid;
+  place-items: center;
+  opacity: 0;
+  background: rgba(12, 12, 12, 0.95);
+  transition: opacity 0.2s;
+}
+.vehicle-photo svg {
+  box-sizing: content-box;
+  padding: 16px;
+  color: white;
+  background: #4d4d4d;
+  border-radius: 50%;
+  transition: background-color 0.2s;
+}
+@media (hover: hover) {
+  .vehicle-photo:hover span {
+    opacity: 1;
+  }
+  .vehicle-photo svg:hover {
+    background: #707070;
+  }
+}
+.vehicle-photo:focus-visible span {
+  opacity: 1;
+}
+html:has(.photo-viewer[open]) {
+  overflow: hidden;
+  overscroll-behavior: none;
+}
+.photo-viewer::backdrop {
+  background: transparent;
+}
+.photo-viewer[open] {
+  position: fixed;
+  inset: 0;
+  width: 100%;
+  height: 100dvh;
+  max-width: none;
+  max-height: none;
+  margin: 0;
+  border: 0;
+  padding: 0;
+  overflow: hidden;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(12, 12, 12, 0.95);
+  user-select: none;
+  touch-action: none;
+  animation: viewer-fade 0.3s ease-out;
+}
+@keyframes viewer-fade {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+/* Sampled spring response for zoom and image entry (stiffness 300, damping 30). */
+.photo-viewer img {
+  --zoom-spring: linear(
+    0,
+    0.1 6%,
+    0.3 12%,
+    0.51 18%,
+    0.69 24%,
+    0.82 30%,
+    0.91 36%,
+    0.96 42%,
+    0.99 50%,
+    1.004 70%,
+    1
+  );
+  max-width: calc(90vw - 100px);
+  max-height: 85vh;
+  border-radius: 10px;
+  object-fit: contain;
+  touch-action: none;
+  animation: viewer-fade 0.5s var(--zoom-spring);
+  transition: transform 0.5s var(--zoom-spring);
+}
+.photo-viewer img[data-zoomed="true"] {
+  cursor: grab;
+}
+.photo-viewer img[data-dragging="true"] {
+  transition: none;
+  cursor: grabbing;
+}
+.photo-viewer button {
+  display: grid;
+  place-items: center;
+  background: #4d4d4d;
+  color: white;
+  border-radius: 50%;
+  border: 0;
+  padding: 0;
+  width: 30px;
+  height: 30px;
+  cursor: pointer;
+  transition:
+    background-color 0.2s,
+    scale 0.15s;
+}
+.photo-viewer button:disabled {
+  opacity: 0.5;
+  cursor: default;
+}
+.photo-viewer button:enabled:hover {
+  background: #707070;
+}
+.photo-viewer button:enabled:active {
+  scale: 0.95;
+}
+.viewer-close {
+  position: absolute;
+  top: 20px;
+  right: 20px;
+}
+.viewer-zoom {
+  position: absolute;
+  bottom: 20px;
+  display: flex;
+  gap: 10px;
+}
+.viewer-arrows {
+  position: absolute;
+  inset-inline: 30px;
+  top: 50%;
+  transform: translateY(-50%);
+  display: flex;
+  justify-content: space-between;
+  pointer-events: none;
+}
+.viewer-arrows button {
+  width: 40px;
+  height: 40px;
+  pointer-events: auto;
+}
+.viewer-arrows svg {
+  width: 20px;
+  height: 20px;
+}
+@media (pointer: coarse), (max-width: 768px) {
+  .photo-viewer img {
+    max-width: 95vw;
+    cursor: grab;
+  }
+  .viewer-arrows {
+    inset-inline: 25px;
+  }
+  .viewer-arrows button {
+    width: 30px;
+    height: 30px;
+  }
+  .viewer-arrows svg {
+    width: 16px;
+    height: 16px;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .photo-viewer[open] {
+    animation: none;
+  }
+}

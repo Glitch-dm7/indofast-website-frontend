@@ -59,6 +59,51 @@ with sync_playwright() as pw:
         page.locator('[aria-label^="Previous vehicle,"]').click()
         page.get_by_role('heading',name='Roamy SL').wait_for()
         assert page.evaluate('document.documentElement.scrollWidth')==width
+        page.goto(url + '/roamy-sl')
+        photos = page.locator('.vehicle-photo')
+        viewer = page.get_by_role('dialog')
+        photo = viewer.locator('img')
+        photos.first.click()
+        viewer.wait_for()
+        assert photo.get_attribute('src') == photos.first.locator('img').get_attribute('src')
+        page.keyboard.press('ArrowLeft')
+        assert photo.get_attribute('src') == photos.last.locator('img').get_attribute('src')
+        viewer.get_by_label('Next photo').click()
+        assert photo.get_attribute('src') == photos.first.locator('img').get_attribute('src')
+        page.keyboard.press('=')
+        assert viewer.get_by_label('Next photo').count() == 0
+        page.keyboard.press('0')
+        viewer.get_by_label('Previous photo').wait_for()
+        photo.dblclick()
+        page.wait_for_function('document.querySelector("dialog img").dataset.zoomed === "true"')
+        viewer.get_by_label('Reset zoom').click()
+        viewer.get_by_label('Next photo').wait_for()
+        page.keyboard.press('Escape')
+        viewer.wait_for(state='hidden')
+        assert photos.first.evaluate('e => document.activeElement === e')
+        photos.nth(1).click()
+        viewer.wait_for()
+        assert photo.get_attribute('src') == photos.nth(1).locator('img').get_attribute('src')
+        if width == 390:
+            def swipe(points):
+                for i, (x, y) in enumerate(points):
+                    cdp.send('Input.dispatchTouchEvent', {
+                        'type': 'touchMove' if i else 'touchStart',
+                        'touchPoints': [{'x': x, 'y': y}],
+                    })
+                cdp.send('Input.dispatchTouchEvent', {'type': 'touchEnd', 'touchPoints': []})
+            swipe([(280, 430), (215, 430), (100, 430)])
+            page.wait_for_function('document.querySelector("dialog img").alt.includes("3 of 4")')
+            swipe([(185, 410), (185, 470), (185, 550)])
+        else:
+            viewer.click(position={'x': 10, 'y': 10})
+        viewer.wait_for(state='hidden')
+        page.goto(url + '/stream-atr')
+        page.locator('.vehicle-photo').click()
+        viewer.wait_for()
+        assert viewer.get_by_label('Next photo').count() == 0
+        viewer.get_by_label('Close gallery').click()
+        viewer.wait_for(state='hidden')
         assert not errors,errors
         if url.startswith('http'):
             assert page.request.get(url+'/not-a-model').status==404
