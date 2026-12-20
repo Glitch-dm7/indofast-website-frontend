@@ -28,3 +28,24 @@ a.framer-YXdWQ:hover{background-color:#b5ba1e!important}
 .framer-OyxVV .framer-dwqwe1{transition:width .28s,height .28s,transform .28s}
 .framer-OyxVV:is(:hover,:focus-visible) .framer-dwqwe1{place-content:flex-end;align-items:flex-end;bottom:0;height:176px;left:auto;right:-16px;top:auto;width:120%;z-index:2;transform:none!important}
 .framer-OyxVV:is(:hover,:focus-visible) .framer-1l62t01{order:0}
+
+/* Inner pages share the outer 16px gutter and the centered footer. */
+[data-page]:not([data-page="home"]) .framer-19asg26-container {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+@media (min-width: 1200px) {
+  [data-page]:not([data-page="home"]) .framer-1hpiesg-container {
+    width: 100%;
+  }
+}
+@media (max-width: 809.98px) {
+  [data-page]:not([data-page="home"]) .framer-1vw3coz-container {
+    position: fixed;
+    inset: 0 0 auto;
+    width: 100%;
+    max-height: 100dvh;
+    overflow-y: auto;
+    z-index: 10;
+  }
+}

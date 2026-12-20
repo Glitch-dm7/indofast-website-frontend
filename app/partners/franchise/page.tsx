@@ -51,7 +51,7 @@ function Impact() {
 export default function Franchise() {
   return (
     <PartnerPage content={content}>
-      <Setup progress setup={content.setup} />
+      <Setup setup={content.setup} />
       <section className="investment">
         <Badge icon={content.icons[3]}>Investment</Badge>
         <Heading first="Investment" last="Calculator" />

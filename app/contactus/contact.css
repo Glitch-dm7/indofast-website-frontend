@@ -5,7 +5,7 @@
 .contact-ui {
   --accent: #e2e419;
   max-width: 1200px;
-  width: calc(100% - 32px);
+  width: 100%;
   margin: auto;
   padding: 68px 0 128px;
   font:

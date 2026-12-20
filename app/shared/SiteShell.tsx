@@ -15,6 +15,7 @@ export function SiteShell({
     <>
       <div
         data-framer-root=""
+        data-page={page}
         className={
           (page === "about" ? "about-page " : "") +
           "framer-WSwWQ framer-pspG0 framer-ncBWv framer-tv13R framer-KAcp0 framer-qO9G9 framer-jOFjr framer-TPJDz framer-72rtr7"

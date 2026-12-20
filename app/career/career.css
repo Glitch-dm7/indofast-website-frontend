@@ -12,7 +12,9 @@
   position: absolute;
   z-index: -1;
   inset: 0 auto 0 50%;
-  width: max(1480px, 100vw);
+  width: min(125%, 1480px);
+  border-radius: 24px;
+  overflow: hidden;
   transform: translateX(-50%);
 }
 .partner-page.career h1 {
@@ -185,9 +187,7 @@
   .career {
     --card-title: 22.72px;
   }
-  .career-hero picture {
-    width: max(1210px, 100vw);
-  }
+
   .career-intro ul {
     max-width: 440px;
   }

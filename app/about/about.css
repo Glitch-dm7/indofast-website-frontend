@@ -528,7 +528,6 @@
 .about-page .portfolios-grid {
   flex: none;
   grid-template-columns: repeat(4, minmax(50px, 1fr));
-  grid-auto-rows: minmax(0, 1fr);
   justify-content: center;
   gap: 20px;
   width: 100%;
@@ -562,7 +561,6 @@
 .about-page .departments-grid {
   flex: none;
   grid-template-columns: repeat(5, minmax(50px, 1fr));
-  grid-auto-rows: minmax(0, 1fr);
   justify-content: center;
   gap: 20px;
   width: 100%;
@@ -1353,17 +1351,15 @@
   border-top-left-radius: 8px;
   border-top-right-radius: 8px;
 }
-.departments-grid > article {
-  height: 360px;
+.departments-grid {
+  --portrait-height: 360px;
 }
 .about-page .about-leadership-placeholder {
-  height: 500px;
+  height: var(--portrait-height, 500px);
   border-radius: 24px;
   background: #26242b;
 }
-.about-page .departments-grid > .about-leadership-placeholder {
-  height: 360px;
-}
+
 .about-page .about-leadership-loading-label {
   position: absolute;
   width: 1px;
@@ -1380,22 +1376,13 @@
   font: 400 1rem/1.4 "Anek Latin", sans-serif;
 }
 @media (min-width: 810px) and (max-width: 1199.98px) {
-  .departments-grid > article,
-  .about-page .departments-grid > .about-leadership-placeholder {
-    height: 420px;
+  .departments-grid {
+    --portrait-height: 420px;
   }
 }
 @media (max-width: 809.98px) {
-  .departments-grid > article,
-  .about-page .departments-grid > .about-leadership-placeholder {
-    height: 300px;
-  }
-  .about-page .framer-1vw3coz-container {
-    position: fixed;
-    left: 0;
-    top: 0;
-    width: 100%;
-    z-index: 10;
+  .departments-grid {
+    --portrait-height: 300px;
   }
 }
 @media (prefers-reduced-motion: reduce) {
