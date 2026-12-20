@@ -1,0 +1,114 @@
+{
+  "hero": "/media/individuals/hero.png",
+  "mobile": "/media/individuals/hero-mobile.png",
+  "intro": "No charging delays. No battery maintenance. Just smooth rides and instant swaps — anytime, anywhere.",
+  "features": [
+    "No Range Anxiety",
+    "Smooth Ride",
+    "100% Charge in secs",
+    "No Battery Worries"
+  ],
+  "benefits": [
+    {
+      "title": "Be the Trendsetter",
+      "body": "Switch now and lead the EV wave before the world catches up.",
+      "art": "/media/individuals/benefit-0.png",
+      "mobile": "/media/individuals/benefit-mobile-0.png"
+    },
+    {
+      "title": "Budget-Friendly Start",
+      "body": "You only pay for the vehicle. We take care of the battery. Thanks to battery swapping, your EV is 40% cheaper upfront.",
+      "art": "/media/individuals/benefit-1.png",
+      "mobile": "/media/individuals/benefit-mobile-1.png"
+    },
+    {
+      "title": "Easy Office Commute",
+      "body": "No crowded public transport. No ride cancellations. No rising fuel costs.",
+      "art": "/media/individuals/benefit-2.png",
+      "mobile": "/media/individuals/benefit-mobile-2.png"
+    },
+    {
+      "title": "In & Out in Seconds",
+      "body": "Like refueling, but cleaner, smarter, and way cooler. Battery swapping takes the same time as a petrol top-up.",
+      "art": "/media/individuals/benefit-3.png",
+      "mobile": "/media/individuals/benefit-mobile-3.png"
+    }
+  ],
+  "photos": [
+    "/media/individuals/rider-0.jpg",
+    "/media/individuals/rider-1.jpg",
+    "/media/individuals/rider-2.jpeg",
+    "/media/individuals/rider-3.jpg",
+    "/media/individuals/rider-4.jpeg",
+    "/media/individuals/rider-5.jpg",
+    "/media/individuals/rider-6.jpg",
+    "/media/individuals/rider-7.jpg"
+  ],
+  "stories": [
+    {
+      "quote": "“Buying a battery was just too expensive. Indofast made it possible for me to go electric without that heavy investment. I now pay only for what I use, and that works perfectly for me.”",
+      "name": "Manoj",
+      "role": "Rider",
+      "art": "/media/home/B8Cpy7OUBcvMcgnBCHMC87o.svg",
+      "portrait": "/media/individuals/portrait-0.png"
+    },
+    {
+      "quote": "“The Indofast app helps me locate the nearest swap station in seconds. It’s super convenient and reliable. My scooter is never out of charge, and I get more rides done in less time.”",
+      "name": "Arun",
+      "role": "Rapido Driver",
+      "art": "/media/home/HYKWSZhx8Uj6dru17rTUYETHw.svg",
+      "portrait": "/media/home/mGRD40nige4ShFZBZkW9spGUV9I.jpg"
+    },
+    {
+      "quote": "“The shift to EV was something I wanted but couldn’t afford until Indofast. They made the transition easy and budget-friendly. I now earn more, save on fuel, and ride without range anxiety.”",
+      "name": "Rahul",
+      "role": "Urban Delivery Executive",
+      "art": "/media/home/B8Cpy7OUBcvMcgnBCHMC87o.svg",
+      "portrait": "/media/individuals/portrait-2.png"
+    },
+    {
+      "quote": "“Charging used to take hours and interrupt my entire day. Now, battery swapping takes just minutes and boosts my productivity. I’ve seen a clear rise in my daily income.”",
+      "name": "Karthik",
+      "role": "E-commerce Delivery Boy",
+      "art": "/media/home/HYKWSZhx8Uj6dru17rTUYETHw.svg",
+      "portrait": "/media/individuals/portrait-3.png"
+    },
+    {
+      "quote": "“Battery swapping helps me save money every single day. I’m using the extra income to support my college fees. It’s quick, easy, and even inspires my friends to switch to electric too.”",
+      "name": "Ankit",
+      "role": "Part-time Delivery Boy",
+      "art": "/media/home/B8Cpy7OUBcvMcgnBCHMC87o.svg",
+      "portrait": "/media/individuals/portrait-4.png"
+    },
+    {
+      "quote": "“After switching from petrol to battery swapping, I save nearly ₹6,000 a month. That’s a big deal for someone riding every day. More rides, fewer stops, and more money in my pocket.”",
+      "name": "Sunita",
+      "role": "Zomato Rider",
+      "art": "/media/home/HYKWSZhx8Uj6dru17rTUYETHw.svg",
+      "portrait": "/media/individuals/portrait-5.jpg"
+    },
+    {
+      "quote": "“Charging used to waste a lot of my work hours. Now I just swap in two minutes and get back on the road. It’s smooth, stress-free, and makes a big difference to my daily earnings.”",
+      "name": "Mohd",
+      "role": "Auto Driver",
+      "art": "/media/home/8lueCtuMaZCw7KSuNQuIeaJ50U.svg",
+      "portrait": "/media/individuals/portrait-6.jpeg"
+    }
+  ],
+  "faces": "/media/home/T87dViYsXvKW91ouayVpMN0rBrA.png",
+  "summary": "Riders like you are already partnering with us. Here are some of their stories.",
+  "icons": [
+    "/media/individuals/range.svg",
+    "/media/individuals/ride.svg",
+    "/media/individuals/charge.svg",
+    "/media/individuals/battery.svg",
+    "/media/individuals/individuals.svg",
+    "/media/individuals/benefits.svg",
+    "/media/individuals/stories.svg"
+  ],
+  "name": "Individuals",
+  "title": "Own an EV for ₹3500* per month!",
+  "storyLabel": "Hear from our Riders",
+  "benefitHeading": ["Here’s why everyone’s riding", "with Indofast Energy"],
+  "storyHeading": ["Real Stories.", "Real Impact."]
+}
