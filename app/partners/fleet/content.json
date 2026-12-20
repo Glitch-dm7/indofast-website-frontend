@@ -1,8 +1,8 @@
 {
   "name": "Fleet",
   "title": "Fleets that never Stop. Energy that never Runs Out",
-  "hero": "/media/partners/fleet-hero.png",
-  "mobile": "/media/partners/fleet-hero-mobile.png",
+  "hero": "/media/partners/fleet-hero.avif",
+  "mobile": "/media/partners/fleet-hero-mobile.webp",
   "intro": "From last-mile to long haul, our battery swapping tech keeps your fleet moving — faster, safer, and smarter.",
   "features": [
     "Scalable Operations",
