@@ -496,92 +496,6 @@
   height: 100px;
   object-fit: contain;
 }
-.estimate {
-  margin-top: 40px;
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 48px;
-  padding: 32px;
-  background: #222224;
-  border-radius: 16px;
-}
-.choices,
-.metrics {
-  display: flex;
-  gap: 24px;
-}
-.estimate fieldset {
-  border: 0;
-  padding: 0;
-  margin: 0;
-}
-.estimate legend,
-.estimate label {
-  font-size: var(--body);
-  margin-bottom: 12px;
-}
-.estimate button,
-.estimate select {
-  font: inherit;
-  color: white;
-  background: #18181a;
-  border: 1px solid #ffffff24;
-  cursor: pointer;
-  padding: 12px 16px;
-  border-radius: 8px;
-  text-transform: capitalize;
-}
-.estimate fieldset:first-child button {
-  border-radius: 32px;
-}
-.estimate button[aria-pressed="true"] {
-  background: var(--yellow);
-  color: #161616;
-}
-.estimate label,
-.estimate select {
-  display: block;
-  margin-top: 20px;
-}
-.estimate select {
-  width: 100%;
-}
-.metric {
-  flex: 1;
-  min-width: 0;
-}
-.estimate em {
-  font-size: var(--body);
-}
-.chart {
-  margin-top: 20px;
-  height: 330px;
-  background: #151515;
-  border-radius: 8px;
-  display: flex;
-  align-items: end;
-}
-.chart i {
-  width: 100%;
-  background: linear-gradient(#f8fb55, #b6b827);
-  border-radius: 8px;
-  transition: height 0.5s cubic-bezier(0.2, 0.8, 0.2, 1);
-}
-.roi {
-  margin-top: 80px;
-}
-.roi output {
-  display: block;
-  font-size: var(--title);
-}
-.partner-page .impact {
-  display: grid;
-  grid-template-columns: repeat(4, 1fr);
-  gap: 24px;
-  margin-top: 56px;
-  padding: 64px 0;
-  font-size: var(--body);
-}
 @media (max-width: 809px) {
   .swapping {
     height: auto;
@@ -600,26 +514,5 @@
   }
   .setup p {
     margin-top: 12px;
-  }
-  .estimate {
-    grid-template-columns: 1fr;
-    padding: 20px;
-  }
-  .choices {
-    flex-wrap: wrap;
-  }
-  .partner-page .impact {
-    grid-template-columns: 1fr 1fr;
-  }
-  .metrics {
-    gap: 10px;
-  }
-  .metric h3 {
-    font-size: 21px;
-  }
-}
-@media (prefers-reduced-motion: reduce) {
-  .chart i {
-    transition: none;
   }
 }

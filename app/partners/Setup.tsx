@@ -4,9 +4,11 @@ export function Setup({
   setup,
   action,
   posters,
+  progress = Boolean(posters),
 }: {
   setup: typeof model.setup;
   action?: React.ReactNode;
+  progress?: boolean;
   posters?: string[];
 }) {
   return (
@@ -21,7 +23,7 @@ export function Setup({
       <ol>
         {setup.steps.map((s, i) => (
           <li key={s.title}>
-            {posters && i < setup.steps.length - 1 && (
+            {progress && i < setup.steps.length - 1 && (
               <span className="step-line" aria-hidden="true">
                 <i data-motion="step-progress" />
               </span>

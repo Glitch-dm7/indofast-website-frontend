@@ -20,16 +20,18 @@ function Choices<T extends string>({
   return (
     <fieldset>
       <legend>{title}</legend>
-      {options.map((x) => (
-        <button
-          type="button"
-          key={x}
-          aria-pressed={value === x}
-          onClick={() => change(x)}
-        >
-          {x}
-        </button>
-      ))}
+      <div>
+        {options.map((x) => (
+          <button
+            type="button"
+            key={x}
+            aria-pressed={value === x}
+            onClick={() => change(x)}
+          >
+            {x}
+          </button>
+        ))}
+      </div>
     </fieldset>
   );
 }

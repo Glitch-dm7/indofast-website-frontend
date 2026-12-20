@@ -3,6 +3,8 @@ import { Setup } from "../Setup";
 import { Calculator } from "./Calculator";
 import { Counter } from "./Counter";
 import content from "./content.json";
+import "./franchise.css";
+
 export const metadata = metadataFor(content);
 const stats = [
   [140, "+", "Total Franchises"],
@@ -12,11 +14,16 @@ const stats = [
 ] as const;
 function Impact() {
   return (
-    <section>
-      <Badge icon={content.icons[5]}>Our Growth</Badge>
+    <section className="growth">
+      <Badge icon={content.icons[3]}>Our Growth</Badge>
       <Heading first="Our Impact" last="In Real Life" />
+      <img
+        className="growth-art"
+        src="/media/partners/franchise-impact.svg"
+        alt=""
+      />
       <ul className="impact">
-        {stats.map(([value, suffix, label]) => (
+        {stats.map(([value, suffix, label], index) => (
           <li key={label}>
             <h2>
               <em>
@@ -24,7 +31,17 @@ function Impact() {
                 {suffix}
               </em>
             </h2>
-            {label}
+            <span>
+              <img
+                src={
+                  index < 2
+                    ? content.icons[4]
+                    : "/media/partners/franchise-city.svg"
+                }
+                alt=""
+              />
+              {label}
+            </span>
           </li>
         ))}
       </ul>
@@ -34,9 +51,9 @@ function Impact() {
 export default function Franchise() {
   return (
     <PartnerPage content={content}>
-      <Setup setup={content.setup} />
-      <section>
-        <Badge icon={content.icons[5]}>Investment</Badge>
+      <Setup progress setup={content.setup} />
+      <section className="investment">
+        <Badge icon={content.icons[3]}>Investment</Badge>
         <Heading first="Investment" last="Calculator" />
         <Calculator />
       </section>
